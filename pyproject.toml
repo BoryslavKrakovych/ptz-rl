@@ -3,6 +3,8 @@ name = "ptz-rl"
 version = "0.1.0"
 description = "RL agent (DQN / PPO) that controls a PTZ camera to keep a moving target centred and close-up"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = [
     "numpy",

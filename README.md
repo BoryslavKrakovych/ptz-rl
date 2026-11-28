@@ -71,3 +71,6 @@ uv run python evaluate.py --models dqn_ptz_seed0 ppo_ptz_seed0
 - Continuous actions (pan / tilt / zoom speed) and SAC.
 - Detector noise and camera latency, an LSTM policy for the POMDP.
 - Real frames: a detector (YOLO) on video instead of a simulated target.
+
+## License
+MIT, see [LICENSE](LICENSE).
